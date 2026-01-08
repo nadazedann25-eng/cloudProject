@@ -1,0 +1,5 @@
+streamlit
+pandas
+pyspark
+PyPDF2
+pyngrok
